@@ -13,5 +13,35 @@
 -d |  --delete | False |  delete query ex.: q=*:* (Lucene Syntax).  |
 
 
+Exemplo de execução: 
+
+Remover todos dos itens no índice: 
+
+```shell 
+update_search -d
+```
+
+Remover todos os itens de uma determinada coleção: 
+
+```shell 
+update_search -c scl -d
+```
+
+Indexar os dados com a diferença do índice em relação ao AM(Article Meta).
+
+```shell 
+update_search -c scl -x
+```
+
+Indexar os dados com a diferença do índice em relação ao AM(Article Meta), por um período de 7 dias:
+
+```shell 
+update_search -c scl -x -p 7
+```
 
 
+Indexar os dados de apenas um ISSN: 
+
+```shell 
+update_search -i 1413-8670
+```
