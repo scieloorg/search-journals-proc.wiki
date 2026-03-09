@@ -27,6 +27,13 @@ Remover todos os itens de uma determinada coleção:
 update_search -c scl -d
 ```
 
+Indexar todos os registros novamente de uma coleção : 
+
+```shell 
+update_search -c scl
+```
+
+
 Indexar os dados com a diferença do índice em relação ao AM(Article Meta).
 
 ```shell 
